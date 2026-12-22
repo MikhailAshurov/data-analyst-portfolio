@@ -8,8 +8,8 @@ Data Analyst Portfolio
 
 🛠 Инструменты
 
-* SQL
-* Excel
+* SQL: написание запросов, агрегация данных, JOIN, подзапросы, CTE и тд.
+* Excel 
 * Python (изучаю)
 
 📊 Мои проекты
