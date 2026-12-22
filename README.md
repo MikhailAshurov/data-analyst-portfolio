@@ -1,4 +1,4 @@
-Data Analyst Portfolio
+# Data Analyst Portfolio
 
 Привет! 👋
 
@@ -23,7 +23,11 @@ SQL
 
 Excel(Google Sheets)
 
-Здесь будут размещаться проекты по обработке, анализу и визуализации данных в Excel.
+[Анализ деятельности салона красоты Waves.](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_01)
+* Анализ доходов и расходов салона.
+* Оценка рентабельности промокампаний.
+* Анализ популярности товаров и услуг.
+* Подготовка аналитических отчётов.
 
 Python
 
