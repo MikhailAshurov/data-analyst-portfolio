@@ -11,5 +11,4 @@ Excel Projects
 * Диаграммы и визуализация
 
 Мои проекты
-
-Здесь будут появляться проекты по мере обучения.
+[Анализ деятельности салона красоты Waves с помощью Excel](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_01)
