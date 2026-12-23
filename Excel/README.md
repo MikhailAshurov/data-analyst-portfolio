@@ -13,3 +13,5 @@ Excel Projects
 Мои проекты
 
 [Анализ деятельности салона красоты Waves с помощью Excel](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_01)
+
+[Анализ обращений в службу поддержки английского языка Яндекс Практикума](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_02)
