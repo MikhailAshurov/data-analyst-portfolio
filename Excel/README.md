@@ -1,4 +1,4 @@
-Excel Projects
+# Excel Projects
 
 В этом разделе собраны мои учебные проекты по анализу данных в Excel.
 
